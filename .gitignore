@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+# Loan data lives outside the repo by default; never commit it.
+loans.json
